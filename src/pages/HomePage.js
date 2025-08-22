@@ -93,7 +93,6 @@ const HomePage = () => {
         } else if( type === 'species'){
             return{
                 'Nombre' : entity.name,
-                'Planeta' : entity.homeworld,
                 'Lenguaje' : entity.language,
             };
         }
