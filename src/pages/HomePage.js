@@ -86,7 +86,6 @@ const HomePage = () => {
             };
         } else if( type === 'films'){
             return{
-                'Título' : entity.title,
                 'Lanzamiento' : entity.release_date,
                 'Productores' : entity.producer,
             };
